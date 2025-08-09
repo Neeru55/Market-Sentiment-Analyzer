@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model caches
+~/.cache/
+cache/
+transformers_cache/
+hf_cache/
+
+# Secrets
+.env
+.env.local
+.env.*
+
+
